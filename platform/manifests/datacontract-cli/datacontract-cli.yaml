@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: datacontract-cli
-          image: datacontract/cli:1.2.4 # renovate: datasource=docker depName=datacontract/cli
+          image: datacontract/cli:1.2.11 # renovate: datasource=docker depName=datacontract/cli
           args: ["api", "--host", "0.0.0.0", "--port", "4242"]
           env:
             # Requests must carry this key as x-api-key; Entropy Data is configured with the same value.
