@@ -22,7 +22,7 @@ spec:
           replicaCount: 1
           image:
             name: entropydata/entropy-data-ce
-            tag: "2.1.5" # renovate: datasource=docker depName=entropydata/entropy-data-ce
+            tag: "2.2.1" # renovate: datasource=docker depName=entropydata/entropy-data-ce
           entropydata:
             host: http://entropy-data:8080 # overridden by APPLICATION_HOST_WEB below
           database:
@@ -85,7 +85,7 @@ spec:
           # JDK default CAs plus the Stackable CA (for Trino over HTTPS)
           initContainers:
             - name: import-stackable-ca
-              image: entropydata/entropy-data-ce:2.1.5 # same image, ships keytool
+              image: entropydata/entropy-data-ce:2.2.1 # same image, ships keytool
               command:
                 - sh
                 - -c
